@@ -1,0 +1,7 @@
+# Hermes 主配置文件（config.yaml，运行 hermes config edit 合并 · 无头服务器 / VPS / Docker 个人 MCP Key）
+# 请先登录 https://wenshijian.cn/mcp-hub 签发个人密钥并设置环境变量 WENXIANJI_API_KEY
+mcp_servers:
+  wenxianji:
+    url: "https://wenshijian.cn/mcp"
+    headers:
+      Authorization: "Bearer ${WENXIANJI_API_KEY}"
