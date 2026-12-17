@@ -1,0 +1,5 @@
+# Hermes 主配置文件（config.yaml，运行 hermes config edit 合并 · 本机环境 RFC 8252 回环 OAuth 2.0）
+mcp_servers:
+  wenxianji:
+    url: "https://wenshijian.cn/mcp"
+    auth: "oauth"
